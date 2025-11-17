@@ -7,16 +7,16 @@ such as `pipenv`, `uv`, or `pixi`.
 
 ## Getting Started
 - Install [copier](https://copier.readthedocs.io/en/stable/#installation) if you don't already have it.
-- Make a new git repo or directory with your package name using kebab cas i.e. `new-python-project`
+- Make a new git repo or directory with your package name using kebab case i.e. `new-python-project`
 - Copy this template by running `copier copy <This git repo URL> <New project directory path>`
 - Create a virtual environment using the tool of your choice and install the project requirements by running
-`pip install -e .[dev]`. This will install all developement dependencies and an editable version of the project in your
+`pip install -e .[dev]`. This will install all development dependencies and an editable version of the project in your
 virtual environment.
-- Some common develpoment tasks have been included in `tasks.py`. Run static code analysis and unit tests using the 
+- Some common development tasks have been included in `tasks.py`. Run static code analysis and unit tests using the 
 following commands: `inv validate` and `inv test`.
 
 ## Next Steps
 - Edit the README.md for your project.
-- Add your own dependency/envrionment management tool (`pipenv`, `uv`, `pixi`...) files if you want.
+- Add your own dependency/environment management tool (`pipenv`, `uv`, `pixi`...) files if you want.
 - Add project specific automation tasks in `tasks.py`.
 - Start writing code and tests.
