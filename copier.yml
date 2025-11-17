@@ -1,0 +1,4 @@
+# questions
+package_name:
+    type: str
+    help: What is your package name?
